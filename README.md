@@ -2,7 +2,7 @@
 
 A fast, highly scalable, and fully responsive currency conversion web application. This project uses dynamic client-side logic to provide instantaneous exchange rate updates between global currencies with clean UI flag synchronization.
 
-LIVE DEMO: https://imad-khan-software.github.io/currency-converter/
+LIVE DEMO: https://globalcurrencyconverter.netlify.app
 
 ## 🚀 Key Features
 
